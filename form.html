@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Latihan Koda 5">
+    <title>form Koda 5</title>
+</head>
+<body>
+    <h2>Form Survey Perokok</h2>
+    <form>
+        <div>
+            <label>Nama:</label><br>
+            <input type="text" name="nama"><br><br>
+        </div>
+
+        <div>
+        <label>Umur:</label><br>
+            <input type="number" name="umur"><br><br>
+        </div>
+
+        <div>
+            <label>Jenis Kelamin:</label><br>
+            <input type="radio" name="gender" value="Laki-laki"> Laki-laki<br>
+            <input type="radio" name="gender" value="Perempuan"> Perempuan<br><br>
+        </div> 
+
+        <div>
+            <label>Apakah anda seorang perokok?</label><br>
+            <select name="status">
+                <option value="">Pilih Jawaban</option>
+                <option>Ya</option>
+                <option>Tidak</option>
+                <option>Dulu tapi sudah berhenti</option>
+            </select><br><br>
+        </div>
+
+        <div>
+            <label>Brand Rokok yang digunakan:</label><br>
+            <input type="checkbox" name="brand" value="sampoerna"> Sampoerna<br>
+            <input type="checkbox" name="brand" value="djarum"> Djarum<br>
+            <input type="checkbox" name="brand" value="marlboro"> Marlboro<br>
+            <input type="checkbox" name="brand" value="gudang garam filter"> Gudang Garam Filter<br>
+            <input type="checkbox" name="brand" value="lainnya"> Lainnya<br><br>
+        </div>
+        <button type="submit">Submit Survey</button>
+        
+    </form>
+
+<br>
+</body>
+</html>
